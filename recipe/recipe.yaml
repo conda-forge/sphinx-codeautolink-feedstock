@@ -45,7 +45,7 @@ tests:
         - python ${{ python_min }}.*
         - pytest >=6.0
     script:
-        # test_references fails on Azure CI.
+      # test_references fails on Azure CI.
       - pytest -k "not test_references"
 
 about:
